@@ -51,6 +51,34 @@ Previously at Earth Scan Systems (2024 to 2026), building GIS and agritech decis
 <table>
 <tr>
 <td width="50%" valign="top">
+<h3>🗂️ WorkVault</h3>
+<p><a href="https://workvault-web.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/mzeeshanh-dev/workvault">Repository</a> · open-source AI engineering work journal</p>
+<p>Capture daily progress, organize project knowledge, search your development history, and generate evidence-based progress reports.</p>
+<ul>
+<li>Groq tool calling over five scoped retrieval tools; answers cite the exact entry, date, file and page</li>
+<li>Per-user Groq keys, AES-256-GCM encrypted, with round-robin rotation, cooldowns and failover</li>
+<li>106 unit, 133 integration and 14 end-to-end tests</li>
+</ul>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+</td>
+<td width="50%" valign="top">
+<h3>🧩 TaaSGrid</h3>
+<p><a href="https://taasgrid.com/"><b>Live site: taasgrid.com</b></a> · source private</p>
+<p>Talent platform covering hiring, student projects, CV tools, AI job matching and learning.</p>
+<ul>
+<li>Express 5 + MongoDB API in eight modules</li>
+<li>JWT in httpOnly cookies, five roles, tenant isolation</li>
+<li>63 integration tests with an in-memory MongoDB</li>
+</ul>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3>🤖 Jarvis</h3>
 <p><a href="https://github.com/mzeeshanh-dev/Jarvis----Personal-AI-Desktop-Assistant"><b>Repository</b></a> · local-first desktop AI agent</p>
 <p>Press a shortcut, speak, and the agent opens apps, drives a browser, reads files and works with Gmail.</p>
@@ -122,21 +150,6 @@ Previously at Earth Scan Systems (2024 to 2026), building GIS and agritech decis
 <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
 </td>
 <td width="50%" valign="top">
-<h3>🧩 TaaSGrid</h3>
-<p><a href="https://taasgrid.com"><b>taasgrid.com</b></a> · source private</p>
-<p>Talent platform covering hiring, student projects, CV tools, AI job matching and learning.</p>
-<ul>
-<li>Express 5 + MongoDB API in eight modules</li>
-<li>JWT in httpOnly cookies, five roles, tenant isolation</li>
-<li>63 integration tests with an in-memory MongoDB</li>
-</ul>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
 <h3>⌨️ Portfolio CLI</h3>
 <p>Run my portfolio in your terminal: <code>npx @zeeshan-dev/software-engineer</code></p>
 <p><a href="https://github.com/mzeeshanh-dev/portfolio-node-cli">Repository</a> · <a href="https://www.npmjs.com/package/@zeeshan-dev/software-engineer">npm package</a></p>
